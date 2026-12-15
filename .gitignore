@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 .env
+src/imox_analytics/outputs
+src/arquivos e tabelas.zip
+src/imox_analytics/2.ipynb
+src/imox_analytics/3.ipynb
+src/imox_analytics/main.ipynb
